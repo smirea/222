@@ -3,7 +3,7 @@
 - Language: Swift
 - Package Manager: Swift Package Manager dependencies in `App.xcodeproj`
 - Target: iOS 27 only (single user, latest OS only; Liquid Glass APIs need no availability checks). There is no Mac app and no Swift package; the Xcode project is the only build.
-- Keep dependencies rare and intentional. The one dependency is Feedback (`https://github.com/smirea/feedback-engine`, branch `master`), shake-to-feedback. It tracks `master`, never a commit: `Package.resolved` is untracked, and `scripts/run` and CI run `scripts/own-packages.ts`, which moves the pin to the branch's current head before building (offline, the pin stays). Building from the Xcode app does not refresh it; use the run script or File › Packages › Update to Latest Package Versions.
+- Keep dependencies rare and intentional. The one dependency is Feedback (`https://github.com/smirea/feedback-engine`, branch `master`), shake-to-feedback. It tracks `master`, never a commit: `Package.resolved` is untracked, and `scripts/run` runs `scripts/own-packages.ts`, which moves the pin to the branch's current head before building (offline, the pin stays). Building from the Xcode app does not refresh it; use the run script or File › Packages › Update to Latest Package Versions.
 
 # Development
 
